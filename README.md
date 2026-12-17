@@ -15,3 +15,5 @@ Code Kaggle:
 > https://www.kaggle.com/code/tranngocthien/download-img
 > https://www.kaggle.com/code/tranngocthien/train-model-dual-vit-gpt2-vietnamese
 > https://www.kaggle.com/code/tranngocthien/test-model-dual-vit-gpt2-vietnamese
+
+Để chạy app, tải checkpoint và giải nén vào region_caption_webapp rồi chạy lệnh trong file run_cmd.md
